@@ -1,0 +1,10 @@
+~$*
+*.bak
+*.mdf
+*.ldf
+.env
+.env.*
+*.tmp
+Thumbs.db
+.DS_Store
+private/

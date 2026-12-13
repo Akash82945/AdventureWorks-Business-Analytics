@@ -4,6 +4,17 @@ An end-to-end academic business intelligence project using Microsoft AdventureWo
 
 ## Explore the project
 
+
+
+## Live Interactive Dashboard
+
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Explore_Now-0078D4?style=for-the-badge&logo=github)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+
+Explore business performance, sales trends, customer analytics, product performance, demand forecasting and strategic insights through an interactive dashboard.
+
+No installation required. Open directly in your browser.
+
+
 - [Interactive web dashboard](docs/index.html) — use the GitHub Pages deployment for live interaction; the web demo uses embedded aggregate data, not a live SQL connection.
 - [Dashboard screenshots](screenshots/)
 - [SQL analysis scripts](sql/)

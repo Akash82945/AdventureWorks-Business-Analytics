@@ -1,61 +1,489 @@
-# AdventureWorks Business Analytics & Demand Forecasting System
 
-An end-to-end academic business intelligence project using Microsoft AdventureWorksDW2022, SQL Server, Excel and Power BI.
+<!-- ====================================================== -->
+<!--           ADVENTUREWORKS BUSINESS ANALYTICS            -->
+<!-- ====================================================== -->
 
-## Explore the project
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F20,50:123A63,100:0078D4&height=220&section=header&text=ADVENTUREWORKS&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Business%20Analytics%20%26%20Demand%20Forecasting&descSize=18&descAlignY=60" width="100%" alt="AdventureWorks Business Analytics"/>
 
+### An End-to-End Business Intelligence Case Study
 
-## Live Interactive Dashboard
+*Transforming historical sales data into actionable business intelligence.*
 
-[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Explore_Now-0078D4?style=for-the-badge&logo=github)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+<br/>
 
-Explore business performance, sales trends, customer analytics, product performance, demand forecasting and strategic insights through an interactive dashboard.
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-563D7C?style=for-the-badge)
 
-No installation required. Open directly in your browser.
+<br/>
 
+[![Live Dashboard](https://img.shields.io/badge/LAUNCH_LIVE_DASHBOARD-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
 
-- [Interactive web dashboard](docs/index.html) — use the GitHub Pages deployment for live interaction; the web demo uses embedded aggregate data, not a live SQL connection.
-- [Dashboard screenshots](screenshots/)
-- [SQL analysis scripts](sql/)
-- [Data quality report](reports/Data_Quality_Report.md)
+[![SQL Analysis](https://img.shields.io/badge/EXPLORE_SQL-172B4D?style=for-the-badge)](sql/)
+[![Dashboard Gallery](https://img.shields.io/badge/DASHBOARD_GALLERY-172B4D?style=for-the-badge)](screenshots/)
+[![Documentation](https://img.shields.io/badge/DOCUMENTATION-172B4D?style=for-the-badge)](reports/)
 
-![Sales and profitability dashboard](screenshots/Sales.png)
+<br/>
 
-![Executive dashboard](screenshots/Executive.png)
+[Overview](#01--executive-summary) •
+[Business Metrics](#02--business-performance) •
+[Dashboards](#04--dashboard-portfolio) •
+[Forecasting](#06--demand-forecasting) •
+[Architecture](#07--system-architecture) •
+[Getting Started](#10--getting-started)
 
-## Reported business results
+</div>
 
-| Metric | Value |
-|---|---:|
-| Sales lines | 121,253 |
-| Orders | 31,455 |
-| Revenue | $109.81M |
-| Gross profit | $12.55M |
-| Gross margin | 11.43% |
-| Units sold | 274,776 |
+---
 
-Internet sales contribute approximately $12.08M gross profit, compared with $0.47M for reseller sales. Gross profit excludes operating expenses.
+## 01 — Executive Summary
 
-## Forecast validation
+AdventureWorks Business Analytics & Demand Forecasting System is an end-to-end academic business intelligence project developed using Microsoft's AdventureWorksDW2022 sample data warehouse.
 
-Excel FORECAST.ETS, 12-month seasonality; training January 2011–May 2013, holdout June–November 2013. Saved workbook results: MAE 1,370.80 units, RMSE 1,456.77 units, MAPE 11.58%, bias (actual minus forecast) −621.49 units. These are six-month holdout results, not guaranteed future accuracy. Sales units are a proxy for demand; no baseline comparison is claimed.
+The project integrates SQL-based analysis, dimensional data modeling, spreadsheet analytics, interactive reporting and time-series forecasting to examine business performance and support strategic decision-making.
 
-## Architecture
+### Business Problem
+
+Revenue alone does not provide a complete picture of business performance. Organizations must understand profitability, customer behavior, product demand and channel-level performance to make informed decisions.
+
+This project addresses these analytical requirements through a structured business intelligence workflow.
+
+### Project Objectives
+
+- Evaluate sales and profitability performance.
+- Identify revenue and margin drivers.
+- Analyze customer and product performance.
+- Examine geographical sales distribution.
+- Compare internet and reseller sales channels.
+- Evaluate promotional performance.
+- Forecast monthly sales-unit demand.
+- Communicate findings through interactive dashboards.
+
+---
+
+## 02 — Business Performance
+
+<div align="center">
+
+| REVENUE ANALYZED | GROSS PROFIT | GROSS MARGIN |
+|:---:|:---:|:---:|
+| **$109.81M** | **$12.55M** | **11.43%** |
+
+| SALES RECORDS | TOTAL ORDERS | UNITS SOLD |
+|:---:|:---:|:---:|
+| **121,253** | **31,455** | **274,776** |
+
+| SQL MODULES | DASHBOARD PREVIEWS | FORECAST MAPE |
+|:---:|:---:|:---:|
+| **11** | **7** | **11.58%** |
+
+</div>
+
+> Metrics represent reported historical results from the AdventureWorks sample dataset. Gross profit excludes operating expenses.
+
+---
+
+## 03 — Business Intelligence Findings
+
+### Sales Channel Performance
+
+| Sales Channel | Revenue | Gross Profit | Revenue Share |
+|:---|---:|---:|---:|
+| Internet | $29.36M | $12.08M | 26.7% |
+| Reseller | $80.45M | $0.47M | 73.3% |
+| **Combined** | **$109.81M** | **$12.55M** | **100%** |
+
+### Key Analytical Insight
+
+Although reseller sales account for approximately 73% of revenue, internet sales contribute approximately 96% of reported gross profit.
+
+This illustrates why profitability should be evaluated alongside revenue when assessing sales-channel performance.
+
+### Strategic Recommendations
+
+| Analytical Observation | Recommended Business Action |
+|:---|:---|
+| High reseller revenue but low gross profit | Review pricing, discounts and product costs |
+| Strong internet gross profit contribution | Evaluate opportunities for direct-channel growth |
+| Historical demand fluctuations | Incorporate demand forecasts into inventory planning |
+| Differences in product performance | Evaluate product assortment and margin contribution |
+| Variations in business performance | Monitor revenue and profitability together |
+
+Recommendations are derived from historical sample-data analysis and do not represent measured business improvements.
+
+---
+
+## 04 — Dashboard Portfolio
+
+<div align="center">
+
+### Executive Business Intelligence Dashboard
+
+<img src="screenshots/Executive.png" width="100%" alt="Executive Dashboard"/>
+
+*Consolidated business performance and executive-level KPI reporting.*
+
+<br/>
+
+[![Explore Dashboard](https://img.shields.io/badge/EXPLORE_INTERACTIVE_DASHBOARD-0078D4?style=for-the-badge)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+
+</div>
+
+### Analytical Dashboard Collection
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+<b>Sales Analytics</b>
+
+<img src="screenshots/Sales.png" width="100%" alt="Sales Analytics"/>
+
+</td>
+<td width="50%" align="center">
+
+<b>Customer Analytics</b>
+
+<img src="screenshots/Customer.png" width="100%" alt="Customer Analytics"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+<b>Product Performance</b>
+
+<img src="screenshots/Product.png" width="100%" alt="Product Analytics"/>
+
+</td>
+<td width="50%" align="center">
+
+<b>Demand Forecasting</b>
+
+<img src="screenshots/Demand_Forcast.png" width="100%" alt="Demand Forecasting"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+<b>Strategic Business Insights</b>
+
+<img src="screenshots/Insights.png" width="100%" alt="Business Insights"/>
+
+</td>
+<td width="50%" align="center">
+
+<b>Excel Business Dashboard</b>
+
+<img src="screenshots/Excel_DashBoard.png" width="100%" alt="Excel Dashboard"/>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>View Full-Size Dashboard Screenshots</b></summary>
+
+### Sales Analytics
+
+![Sales Dashboard](screenshots/Sales.png)
+
+### Customer Analytics
+
+![Customer Dashboard](screenshots/Customer.png)
+
+### Product Performance
+
+![Product Dashboard](screenshots/Product.png)
+
+### Demand Forecasting
+
+![Demand Forecasting](screenshots/Demand_Forcast.png)
+
+### Business Insights
+
+![Business Insights](screenshots/Insights.png)
+
+### Excel Dashboard
+
+![Excel Dashboard](screenshots/Excel_DashBoard.png)
+
+</details>
+
+---
+
+## 05 — Technology & Analytical Capabilities
+
+| Technology | Implementation |
+|:---|:---|
+| SQL Server | Relational data management and analytical queries |
+| SSMS | Database exploration and SQL development |
+| Microsoft Excel | Spreadsheet analytics and time-series forecasting |
+| Power Query | Data preparation and transformation |
+| Power BI | Interactive reporting and business intelligence |
+| DAX | Analytical measures and KPI calculations |
+| HTML, CSS, JavaScript | Browser-based dashboard demonstration |
+| Git & GitHub | Version control and project documentation |
+| GitHub Pages | Public dashboard deployment |
+
+### Core Competencies Demonstrated
+
+<div align="center">
+
+![SQL](https://img.shields.io/badge/SQL_Analytics-172B4D?style=flat-square)
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-172B4D?style=flat-square)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-172B4D?style=flat-square)
+![Data Modeling](https://img.shields.io/badge/Data_Modeling-172B4D?style=flat-square)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-172B4D?style=flat-square)
+![KPI](https://img.shields.io/badge/KPI_Development-172B4D?style=flat-square)
+![Forecasting](https://img.shields.io/badge/Time_Series_Forecasting-172B4D?style=flat-square)
+![Visualization](https://img.shields.io/badge/Data_Visualization-172B4D?style=flat-square)
+![Storytelling](https://img.shields.io/badge/Data_Storytelling-172B4D?style=flat-square)
+
+</div>
+
+---
+
+## 06 — Demand Forecasting
+
+### Methodology
+
+Monthly sales-unit demand was estimated using Microsoft Excel's FORECAST.ETS function.
+
+A chronological holdout strategy was used to evaluate forecast performance on historical observations excluded from the training period.
+
+| Parameter | Configuration |
+|:---|:---|
+| Forecasting technique | Exponential Triple Smoothing |
+| Implementation | Excel FORECAST.ETS |
+| Target variable | Monthly sales units |
+| Seasonal period | 12 months |
+| Training period | January 2011 – May 2013 |
+| Training observations | 29 months |
+| Validation period | June 2013 – November 2013 |
+| Validation observations | 6 months |
+
+### Forecast Evaluation
+
+<div align="center">
+
+| MAE | RMSE | MAPE | BIAS |
+|:---:|:---:|:---:|:---:|
+| **1,370.80** | **1,456.77** | **11.58%** | **−621.49** |
+| Units | Units | Percentage | Units |
+
+</div>
+
+### Interpretation
+
+- MAE represents the average absolute forecasting error.
+- RMSE assigns greater weight to larger forecasting errors.
+- MAPE expresses the average absolute error relative to actual sales.
+- Negative bias indicates average overforecasting during validation.
+
+These results describe a six-month historical evaluation, not guaranteed future forecasting accuracy.
+
+[Explore Forecast Validation SQL](sql/Forecast_Validation.sql)
+
+---
+
+## 07 — System Architecture
+
+```mermaid
+flowchart TD
+    A[AdventureWorksDW2022] --> B[SQL Server and SSMS]
+    B --> C[Data Quality Assessment]
+    C --> D[SQL Business Analysis]
+    D --> E[Power Query]
+    E --> F[Dimensional Data Model]
+    F --> G[DAX Measures]
+    G --> H[Power BI Dashboards]
+    D --> I[Excel Analytics]
+    I --> J[ETS Demand Forecasting]
+    H --> K[Business Insights]
+    J --> K
+    K --> L[Web Dashboard Demonstration]
+    L --> M[GitHub Pages]
+```
+
+<details>
+<summary><b>View Detailed Architecture Diagram</b></summary>
 
 ![Architecture](screenshots/AdventureWorks%20Business%20Analytics%20Architecture.png)
 
-## Reproduce the analysis
+</details>
 
-1. Obtain the [AdventureWorksDW2022 backup](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure) and restore it in a compatible SQL Server instance.
-2. Open SSMS, select AdventureWorksDW2022 and execute the numbered SQL scripts in order. Run Forecast_Validation.sql for monthly demand.
-3. The original Excel and Power BI files are retained in the college submission package; publish them separately only after reviewing embedded data, connections and metadata. Update local source connections before refreshing.
-4. Open docs/index.html in a browser or use GitHub Pages. Internet access may be required for external chart libraries.
+<details>
+<summary><b>View Analytics Workflow Diagram</b></summary>
 
-## Limitations
+![Workflow](screenshots/AdventureWorks%20Analytics%20Workflow.png)
 
-The dataset is historical sample data. Some development screenshots show filtered results or unreconciled values (notably the insights margin of 9.82% versus the reported aggregate 11.43%). SQL and desktop BI refresh were not independently executed during packaging. The web demo is illustrative, not a live BI service.
+</details>
 
-## Credits
+---
 
-Microsoft AdventureWorks sample database. Academic project using SQL Server, SSMS, Excel, Power Query, Power BI and DAX.
+## 08 — Data Source & SQL Analytics
+
+### Dataset
+
+| Attribute | Details |
+|:---|:---|
+| Database | AdventureWorksDW2022 |
+| Provider | Microsoft |
+| Domain | Retail and sales analytics |
+| Data model | Dimensional data warehouse |
+| Sales channels | Internet and reseller |
+| Sales lines analyzed | 121,253 |
+
+[Official AdventureWorks Dataset](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
+
+### SQL Analysis Modules
+
+| Module | Analytical Purpose |
+|:---|:---|
+| [01 — Database Overview](sql/01_database_overview.sql) | Database exploration |
+| [02 — Sales Overview](sql/02_sales_overview.sql) | Sales performance |
+| [03 — Data Quality](sql/03_data_quality.sql) | Data quality assessment |
+| [04 — Executive KPIs](sql/04_executive_kpi.sql) | Business metrics |
+| [05 — Annual Sales](sql/05_annual_sales.sql) | Historical sales trends |
+| [06 — Category Performance](sql/06_category_performance.sql) | Product category analysis |
+| [07 — Geographical Performance](sql/07_geographical_performance.sql) | Regional performance |
+| [08 — Customer Performance](sql/08_customer_performance.sql) | Customer analytics |
+| [09 — Promotion Analysis](sql/09_promotion_analysis.sql) | Promotional performance |
+| [Database Loading](sql/DatabaseLoading.sql) | Database preparation |
+| [Forecast Validation](sql/Forecast_Validation.sql) | Monthly demand extraction |
+
+### Data Quality Documentation
+
+- [Data Quality Assessment Report](reports/Data_Quality_Report.md)
+- [Database Column Reference](data/Database_Columns.csv)
+
+---
+
+## 09 — Repository Structure
+
+```text
+AdventureWorks-Business-Analytics/
+│
+├── data/
+│   └── Database_Columns.csv
+│
+├── docs/
+│   └── index.html
+│
+├── reports/
+│   └── Data_Quality_Report.md
+│
+├── screenshots/
+│   ├── Executive.png
+│   ├── Sales.png
+│   ├── Customer.png
+│   ├── Product.png
+│   ├── Demand_Forcast.png
+│   ├── Insights.png
+│   ├── Excel_DashBoard.png
+│   └── Architecture and Workflow diagrams
+│
+├── sql/
+│   └── 11 SQL analysis scripts
+│
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 10 — Getting Started
+
+### Explore Online
+
+No installation is required to access the hosted web demonstration.
+
+[Launch AdventureWorks Dashboard](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+
+### Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Akash82945/AdventureWorks-Business-Analytics.git
+```
+
+Navigate to the project:
+
+```bash
+cd AdventureWorks-Business-Analytics
+```
+
+Open `docs/index.html` in a web browser.
+
+Internet access may be required for external chart libraries.
+
+### Reproduce the SQL Analysis
+
+1. Install Microsoft SQL Server and SSMS.
+2. Download the AdventureWorksDW2022 database backup.
+3. Restore the database in SQL Server.
+4. Select AdventureWorksDW2022 in SSMS.
+5. Execute the numbered SQL scripts.
+6. Run Forecast_Validation.sql for monthly sales-unit data.
+
+The original Excel and Power BI files are retained separately in the academic submission package.
+
+---
+
+## 11 — Project Scope & Limitations
+
+- This project uses historical Microsoft sample business data.
+- The web dashboard uses embedded aggregate data rather than a live SQL connection.
+- Sales units are used as a proxy for demand.
+- Forecast validation covers six historical holdout months.
+- No forecasting baseline comparison is claimed.
+- Some development screenshots contain filtered or unreconciled values, including a displayed gross margin of 9.82% versus the reported aggregate margin of 11.43%.
+- SQL execution and desktop BI refresh were not independently verified during repository packaging.
+
+---
+
+## 12 — Project Contributors
+
+<div align="center">
+
+### Akash Kumar
+
+**Data Analytics & Business Intelligence**
+
+SQL Server · Power BI · Excel · DAX · Data Visualization
+
+[![GitHub](https://img.shields.io/badge/GitHub-Akash82945-181717?style=for-the-badge&logo=github)](https://github.com/Akash82945)
+
+### Ankit Kumar
+
+**Academic Project Contributor**
+
+</div>
+
+---
+
+## Acknowledgements
+
+This academic project uses Microsoft's AdventureWorks sample database and Microsoft business intelligence technologies for educational and portfolio demonstration purposes.
+
+---
+
+<div align="center">
+
+### DATA → INSIGHTS → DECISIONS
+
+*AdventureWorks Business Analytics & Demand Forecasting System*
+
+[![Live Dashboard](https://img.shields.io/badge/VIEW_LIVE_PROJECT-0078D4?style=for-the-badge)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+[![GitHub](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/Akash82945/AdventureWorks-Business-Analytics)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F20,50:123A63,100:0078D4&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>

@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F20,50:123A63,100:0078D4&height=220&section=header&text=ADVENTUREWORKS&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Business%20Analytics%20%26%20Demand%20Forecasting&descSize=18&descAlignY=60" width="100%" alt="AdventureWorks Business Analytics"/>
+<img src="screenshots/hero-banner.png" width="100%" alt="AdventureWorks Business Analytics"/>
 
 ### An End-to-End Business Intelligence Case Study
 

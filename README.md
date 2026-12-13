@@ -137,31 +137,143 @@ This project addresses these analytical requirements through a structured busine
 
 ## 03 — Business Intelligence Findings
 
-### Sales Channel Performance
+<div align="center">
 
-| Sales Channel | Revenue | Gross Profit | Revenue Share |
-|:---|---:|---:|---:|
-| Internet | $29.36M | $12.08M | 26.7% |
-| Reseller | $80.45M | $0.47M | 73.3% |
-| **Combined** | **$109.81M** | **$12.55M** | **100%** |
+### Sales Channel Intelligence
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+<img src="https://img.shields.io/badge/INTERNET_SALES-0284C7?style=for-the-badge"/>
+
+<h1>$29.36M</h1>
+<b>Total Revenue</b>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/GROSS_PROFIT-$12.08M-059669?style=flat-square"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/GROSS_MARGIN-41.14%25-059669?style=flat-square"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/REVENUE_SHARE-26.7%25-0284C7?style=flat-square"/>
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://img.shields.io/badge/RESELLER_SALES-7C3AED?style=for-the-badge"/>
+
+<h1>$80.45M</h1>
+<b>Total Revenue</b>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/GROSS_PROFIT-$0.47M-D97706?style=flat-square"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/GROSS_MARGIN-0.58%25-D97706?style=flat-square"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/REVENUE_SHARE-73.3%25-7C3AED?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+### Revenue & Profit Contribution
+
+| Performance Metric | Internet Sales | Reseller Sales |
+|:---|:---:|:---:|
+| Revenue | **$29.36M** | **$80.45M** |
+| Gross Profit | **$12.08M** | **$0.47M** |
+| Revenue Share | ![26.7%](https://img.shields.io/badge/26.7%25-0284C7) | ![73.3%](https://img.shields.io/badge/73.3%25-7C3AED) |
+| Profit Contribution | ![96.3%](https://img.shields.io/badge/96.3%25-059669) | ![3.7%](https://img.shields.io/badge/3.7%25-D97706) |
+| Gross Margin | ![41.14%](https://img.shields.io/badge/41.14%25-059669) | ![0.58%](https://img.shields.io/badge/0.58%25-D97706) |
 
 ### Key Analytical Insight
 
-Although reseller sales account for approximately 73% of revenue, internet sales contribute approximately 96% of reported gross profit.
+> [!IMPORTANT]
+> **Revenue leadership does not necessarily translate into profitability leadership.**
+>
+> Reseller sales account for approximately **73.3% of total revenue**, while internet sales contribute approximately **96.3% of reported gross profit**.
+>
+> This highlights the importance of evaluating revenue, costs and profitability together when assessing business performance.
 
-This illustrates why profitability should be evaluated alongside revenue when assessing sales-channel performance.
+---
 
-### Strategic Recommendations
+### Strategic Business Recommendations
 
-| Analytical Observation | Recommended Business Action |
-|:---|:---|
-| High reseller revenue but low gross profit | Review pricing, discounts and product costs |
-| Strong internet gross profit contribution | Evaluate opportunities for direct-channel growth |
-| Historical demand fluctuations | Incorporate demand forecasts into inventory planning |
-| Differences in product performance | Evaluate product assortment and margin contribution |
-| Variations in business performance | Monitor revenue and profitability together |
+<table>
+<tr>
+<th width="30%">Strategic Focus</th>
+<th width="35%">Analytical Observation</th>
+<th width="35%">Recommended Action</th>
+</tr>
 
-Recommendations are derived from historical sample-data analysis and do not represent measured business improvements.
+<tr>
+<td>
+
+![Profitability](https://img.shields.io/badge/PROFITABILITY-0284C7?style=for-the-badge)
+
+</td>
+<td>High reseller revenue but low gross profit.</td>
+<td>Review reseller pricing, discounts and product costs.</td>
+</tr>
+
+<tr>
+<td>
+
+![Growth](https://img.shields.io/badge/CHANNEL_GROWTH-059669?style=for-the-badge)
+
+</td>
+<td>Strong internet sales contribution to gross profit.</td>
+<td>Evaluate opportunities for direct-channel growth.</td>
+</tr>
+
+<tr>
+<td>
+
+![Forecasting](https://img.shields.io/badge/DEMAND_PLANNING-7C3AED?style=for-the-badge)
+
+</td>
+<td>Historical fluctuations in monthly sales demand.</td>
+<td>Incorporate demand forecasts into inventory planning.</td>
+</tr>
+
+<tr>
+<td>
+
+![Product](https://img.shields.io/badge/PRODUCT_STRATEGY-EA580C?style=for-the-badge)
+
+</td>
+<td>Differences in product and category performance.</td>
+<td>Evaluate product assortment and margin contribution.</td>
+</tr>
+
+<tr>
+<td>
+
+![Monitoring](https://img.shields.io/badge/KPI_MONITORING-DB2777?style=for-the-badge)
+
+</td>
+<td>Variations in revenue and profitability.</td>
+<td>Monitor revenue and profitability together.</td>
+</tr>
+
+</table>
+
+> [!NOTE]
+> Recommendations are derived from historical AdventureWorks sample-data analysis and do not represent measured business improvements. Percentage calculations are approximate and based on rounded reported financial values.
+
+---
 
 ---
 

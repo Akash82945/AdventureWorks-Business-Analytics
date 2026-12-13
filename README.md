@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="screenshots/hero-banner.png" width="100%" alt="AdventureWorks Business Analytics"/>
+<img src="./screenshots/hero-banner.png" width="100%" alt="AdventureWorks Business Analytics"/>
 
 ### An End-to-End Business Intelligence Case Study
 
@@ -65,27 +65,75 @@ This project addresses these analytical requirements through a structured busine
 
 ---
 
+
 ## 02 — Business Performance
 
 <div align="center">
 
-| REVENUE ANALYZED | GROSS PROFIT | GROSS MARGIN |
-|:---:|:---:|:---:|
-| **$109.81M** | **$12.55M** | **11.43%** |
+### Executive KPI Scorecard
 
-| SALES RECORDS | TOTAL ORDERS | UNITS SOLD |
-|:---:|:---:|:---:|
-| **121,253** | **31,455** | **274,776** |
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/REVENUE_ANALYZED-0284C7?style=for-the-badge"/>
+<h2>$109.81M</h2>
+<sub>Total Historical Revenue</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/GROSS_PROFIT-059669?style=for-the-badge"/>
+<h2>$12.55M</h2>
+<sub>Total Gross Profit</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/GROSS_MARGIN-D97706?style=for-the-badge"/>
+<h2>11.43%</h2>
+<sub>Profitability Ratio</sub>
+</td>
+</tr>
 
-| SQL MODULES | DASHBOARD PREVIEWS | FORECAST MAPE |
-|:---:|:---:|:---:|
-| **11** | **7** | **11.58%** |
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/SALES_RECORDS-7C3AED?style=for-the-badge"/>
+<h2>121,253</h2>
+<sub>Sales Lines Analyzed</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/TOTAL_ORDERS-EA580C?style=for-the-badge"/>
+<h2>31,455</h2>
+<sub>Historical Orders</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/UNITS_SOLD-0D9488?style=for-the-badge"/>
+<h2>274,776</h2>
+<sub>Total Sales Quantity</sub>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/SQL_MODULES-2563EB?style=for-the-badge"/>
+<h2>11</h2>
+<sub>Analytical SQL Scripts</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/DASHBOARDS-DB2777?style=for-the-badge"/>
+<h2>7</h2>
+<sub>Dashboard Previews</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/FORECAST_MAPE-4F46E5?style=for-the-badge"/>
+<h2>11.58%</h2>
+<sub>Historical Forecast Error</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
-> Metrics represent reported historical results from the AdventureWorks sample dataset. Gross profit excludes operating expenses.
+> Metrics represent historical analytical results from the AdventureWorksDW2022 sample dataset. Gross profit excludes operating expenses.
 
 ---
+
 
 ## 03 — Business Intelligence Findings
 

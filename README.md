@@ -379,33 +379,176 @@ This project addresses these analytical requirements through a structured busine
 
 ## 05 — Technology & Analytical Capabilities
 
-| Technology | Implementation |
-|:---|:---|
-| SQL Server | Relational data management and analytical queries |
-| SSMS | Database exploration and SQL development |
-| Microsoft Excel | Spreadsheet analytics and time-series forecasting |
-| Power Query | Data preparation and transformation |
-| Power BI | Interactive reporting and business intelligence |
-| DAX | Analytical measures and KPI calculations |
-| HTML, CSS, JavaScript | Browser-based dashboard demonstration |
-| Git & GitHub | Version control and project documentation |
-| GitHub Pages | Public dashboard deployment |
-
-### Core Competencies Demonstrated
-
 <div align="center">
 
-![SQL](https://img.shields.io/badge/SQL_Analytics-172B4D?style=flat-square)
-![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-172B4D?style=flat-square)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-172B4D?style=flat-square)
-![Data Modeling](https://img.shields.io/badge/Data_Modeling-172B4D?style=flat-square)
-![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-172B4D?style=flat-square)
-![KPI](https://img.shields.io/badge/KPI_Development-172B4D?style=flat-square)
-![Forecasting](https://img.shields.io/badge/Time_Series_Forecasting-172B4D?style=flat-square)
-![Visualization](https://img.shields.io/badge/Data_Visualization-172B4D?style=flat-square)
-![Storytelling](https://img.shields.io/badge/Data_Storytelling-172B4D?style=flat-square)
+### Technology Stack
+
+<table>
+<tr>
+<td width="25%" align="center">
+
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+
+<br/><br/>
+<b>Database & Analytics</b>
+<br/>
+<sub>SQL Queries · Data Extraction</sub>
+
+</td>
+<td width="25%" align="center">
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+<br/><br/>
+<b>Business Intelligence</b>
+<br/>
+<sub>Interactive Dashboards</sub>
+
+</td>
+<td width="25%" align="center">
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+
+<br/><br/>
+<b>Spreadsheet Analytics</b>
+<br/>
+<sub>Analysis · Forecasting</sub>
+
+</td>
+<td width="25%" align="center">
+
+<img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge"/>
+
+<br/><br/>
+<b>Analytical Measures</b>
+<br/>
+<sub>KPIs · Business Metrics</sub>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/Power_Query-7C3AED?style=for-the-badge"/>
+
+<br/><br/>
+<b>Data Transformation</b>
+<br/>
+<sub>Cleaning · Preparation</sub>
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/SSMS-EA580C?style=for-the-badge"/>
+
+<br/><br/>
+<b>Database Management</b>
+<br/>
+<sub>SQL Development</sub>
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/Web_Dashboard-0D9488?style=for-the-badge"/>
+
+<br/><br/>
+<b>Web Visualization</b>
+<br/>
+<sub>HTML · CSS · JavaScript</sub>
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+<br/><br/>
+<b>Version Control</b>
+<br/>
+<sub>Git · GitHub Pages</sub>
+
+</td>
+</tr>
+</table>
 
 </div>
+
+### Technology Implementation
+
+| Technology | Application in This Project |
+|:---|:---|
+| ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) | Relational data management, extraction and analytical queries |
+| ![SSMS](https://img.shields.io/badge/SSMS-EA580C?style=flat-square) | Database exploration and SQL development |
+| ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) | Spreadsheet analytics and ETS demand forecasting |
+| ![Power Query](https://img.shields.io/badge/Power_Query-7C3AED?style=flat-square) | Data cleaning, preparation and transformation |
+| ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) | Interactive reporting and business intelligence |
+| ![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square) | Analytical measures and KPI calculations |
+| ![Web](https://img.shields.io/badge/HTML_CSS_JS-0D9488?style=flat-square) | Browser-based interactive dashboard demonstration |
+| ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | Version control and project documentation |
+| ![Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github) | Public dashboard deployment |
+
+---
+
+### Core Analytical Competencies
+
+#### Data Engineering & Preparation
+
+![SQL Analytics](https://img.shields.io/badge/SQL_Analytics-0284C7?style=for-the-badge)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-0284C7?style=for-the-badge)
+![Data Transformation](https://img.shields.io/badge/Data_Transformation-0284C7?style=for-the-badge)
+![Data Quality](https://img.shields.io/badge/Data_Quality-0284C7?style=for-the-badge)
+
+#### Business Intelligence & Reporting
+
+![Data Modeling](https://img.shields.io/badge/Data_Modeling-D97706?style=for-the-badge)
+![DAX Measures](https://img.shields.io/badge/DAX_Measures-D97706?style=for-the-badge)
+![KPI Development](https://img.shields.io/badge/KPI_Development-D97706?style=for-the-badge)
+![Dashboard Design](https://img.shields.io/badge/Dashboard_Design-D97706?style=for-the-badge)
+
+#### Predictive Analytics & Forecasting
+
+![Time Series](https://img.shields.io/badge/Time_Series_Forecasting-059669?style=for-the-badge)
+![ETS](https://img.shields.io/badge/Exponential_Smoothing-059669?style=for-the-badge)
+![Validation](https://img.shields.io/badge/Forecast_Validation-059669?style=for-the-badge)
+![Error Analysis](https://img.shields.io/badge/Error_Analysis-059669?style=for-the-badge)
+
+#### Business Analysis & Communication
+
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-7C3AED?style=for-the-badge)
+![Visualization](https://img.shields.io/badge/Data_Visualization-7C3AED?style=for-the-badge)
+![Storytelling](https://img.shields.io/badge/Data_Storytelling-7C3AED?style=for-the-badge)
+![Insights](https://img.shields.io/badge/Business_Insights-7C3AED?style=for-the-badge)
+![Reporting](https://img.shields.io/badge/Strategic_Reporting-7C3AED?style=for-the-badge)
+
+---
+
+### End-to-End Analytical Workflow
+
+```mermaid
+flowchart LR
+    A[(SQL Server)] --> B[Data Preparation]
+    B --> C[Data Modeling]
+    C --> D[DAX and KPIs]
+    D --> E[Power BI]
+    B --> F[Excel Forecasting]
+    E --> G[Business Insights]
+    F --> G
+    G --> H[Web Dashboard]
+
+    style A fill:#991B1B,color:#fff
+    style B fill:#1D4ED8,color:#fff
+    style C fill:#6D28D9,color:#fff
+    style D fill:#0369A1,color:#fff
+    style E fill:#CA8A04,color:#fff
+    style F fill:#15803D,color:#fff
+    style G fill:#0F766E,color:#fff
+    style H fill:#334155,color:#fff
+```
+
+> [!TIP]
+> This project demonstrates an integrated analytics workflow, from database exploration and data preparation to business intelligence, demand forecasting and decision-oriented reporting.
+
+---
 
 ---
 

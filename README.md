@@ -1134,22 +1134,20 @@ flowchart LR
 
 <div align="center">
 
-![Team](https://img.shields.io/badge/PROJECT_CONTRIBUTORS-0284C7?style=for-the-badge)
-![Academic](https://img.shields.io/badge/FINAL_YEAR_PROJECT-7C3AED?style=for-the-badge)
+![Team](https://img.shields.io/badge/PROJECT_TEAM-0284C7?style=for-the-badge)
+![Collaboration](https://img.shields.io/badge/COLLABORATIVE_PROJECT-059669?style=for-the-badge)
 
 <table>
 <tr>
 <td width="50%" align="center">
 
-<img src="https://github.com/Akash82945.png" width="110" alt="Akash Kumar GitHub Profile"/>
+<a href="https://github.com/Akash82945">
+<img src="https://github.com/Akash82945.png" width="120" alt="Akash Kumar"/>
+</a>
 
 <h2>Akash Kumar</h2>
 
-<img src="https://img.shields.io/badge/DATA_ANALYTICS-0284C7?style=for-the-badge"/>
-
-<p><b>Data Analytics & Business Intelligence</b></p>
-
-SQL Server · Power BI · Excel · DAX
+<img src="https://img.shields.io/badge/PROJECT_CONTRIBUTOR-0284C7?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -1158,17 +1156,22 @@ SQL Server · Power BI · Excel · DAX
 </a>
 
 </td>
+
 <td width="50%" align="center">
 
-<img src="https://img.shields.io/badge/AK-Ankit_Kumar-0D9488?style=for-the-badge"/>
+<a href="https://github.com/ankitkumar7160">
+<img src="https://github.com/ankitkumar7160.png" width="120" alt="Ankit Kumar"/>
+</a>
 
 <h2>Ankit Kumar</h2>
 
 <img src="https://img.shields.io/badge/PROJECT_CONTRIBUTOR-059669?style=for-the-badge"/>
 
-<p><b>Academic Project Contributor</b></p>
+<br/><br/>
 
-Collaborative Final Year Project
+<a href="https://github.com/ankitkumar7160">
+<img src="https://img.shields.io/badge/GitHub-ankitkumar7160-181717?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 </tr>
@@ -1179,13 +1182,14 @@ Collaborative Final Year Project
 | Attribute | Details |
 |:---|:---|
 | Institution | Khalsa College of Engineering & Technology |
-| Location | Amritsar, Punjab, India |
-| Program | Bachelor of Technology |
 | Project Type | Final Year Major Project |
 | Domain | Data Analytics & Business Intelligence |
 | Academic Year | 2026 |
+| Development | Collaborative Academic Project |
 
 </div>
+
+---
 
 ---
 

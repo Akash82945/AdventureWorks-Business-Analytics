@@ -1,3 +1,4 @@
+<a name="top"></a>
 
 <!-- ====================================================== -->
 <!--           ADVENTUREWORKS BUSINESS ANALYTICS            -->
@@ -116,7 +117,7 @@ This project addresses these analytical requirements through a structured busine
 <sub>Analytical SQL Scripts</sub>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/DASHBOARDS-DB2777?style=for-the-badge"/>
+<a href="screenshots/"><img src="https://img.shields.io/badge/DASHBOARDS-DB2777?style=for-the-badge"/></a>
 <h2>7</h2>
 <sub>Dashboard Previews</sub>
 </td>
@@ -1201,7 +1202,7 @@ flowchart LR
 
 ![Acknowledgements](https://img.shields.io/badge/ACKNOWLEDGEMENTS-7C3AED?style=for-the-badge)
 ![Microsoft](https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft)
-![Open Resources](https://img.shields.io/badge/OPEN_LEARNING_RESOURCES-059669?style=for-the-badge)
+[![Open Resources](https://img.shields.io/badge/OPEN_LEARNING_RESOURCES-059669?style=for-the-badge)](https://learn.microsoft.com/)
 
 </div>
 
@@ -1324,6 +1325,6 @@ Developed by **Akash Kumar & Ankit Kumar**
 
 Final Year Major Project | 2026
 
-[Back to Top](#)
+[Back to Top](#top)
 
 </div>

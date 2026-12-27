@@ -282,7 +282,13 @@ This project addresses these analytical requirements through a structured busine
 
 <div align="center">
 
-### Executive Business Intelligence Dashboard
+### Executive companion report · browser dashboard theme
+
+<img src="screenshots/Executive_Companion.png" width="100%" alt="Graphite and brass executive report derived from the AdventureWorks browser dashboard aggregates"/>
+
+*Static companion report generated from the existing reported sample-data aggregates. [Open the interactive dashboard](https://akash82945.github.io/AdventureWorks-Business-Analytics/) for the matching enterprise theme. To regenerate this preview, run `python scripts/generate_dashboard_preview.py` with Matplotlib installed.*
+
+### Original Power BI Executive Dashboard
 
 <img src="screenshots/Executive.png" width="100%" alt="Executive Dashboard"/>
 
